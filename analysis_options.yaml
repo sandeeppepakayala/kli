@@ -1,0 +1,10 @@
+# Enables recommended Flutter lints
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Disable avoid_print rule
+    avoid_print: false
+
+    # Prefer single quotes for strings
+    prefer_single_quotes: true
